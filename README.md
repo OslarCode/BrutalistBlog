@@ -1,8 +1,7 @@
-# Blog App with Vite.js, React, and Tailwind CSS
+# BrutalistBlog
 
-Este proyecto es una aplicación de blog construida con Vite.js, React y Tailwind CSS. La aplicación permite visualizar una lista de posts, filtrarlos por etiquetas, y ver el contenido completo de cada post en una página dedicada. Los posts están escritos en formato Markdown y se cargan dinámicamente desde archivos locales.
-
-![ScreenCapture](screencapture-localhost-5173-2024-07-24-10_36_56.png)
+**BrutalistBlog** es un portfolio tipo blog personal desarrollado como demo creativa para mostrar habilidades en diseño web, desarrollo frontend moderno y estilización brutalista.  
+El proyecto es completamente estático, sin backend, y usa datos locales. Está construido con tecnologías modernas, animaciones suaves y un diseño minimalista, directo y tipográfico.
 
 ## Características
 
@@ -12,14 +11,25 @@ Este proyecto es una aplicación de blog construida con Vite.js, React y Tailwin
 - **Soporte para Markdown**: Los posts están escritos en archivos Markdown y se renderizan como HTML.
 - **Estilos con Tailwind CSS**: Utiliza Tailwind CSS para un diseño moderno y receptivo.
 
-## Tecnologías Utilizadas
+## 🚀 Tecnologías utilizadas
 
-- **Vite.js**: Herramienta de construcción rápida y moderna para aplicaciones de frontend.
-- **React**: Biblioteca para construir interfaces de usuario.
-- **Tailwind CSS**: Framework de utilidades CSS para diseñar de manera rápida y flexible.
-- **vite-plugin-md**: Plugin para importar y procesar archivos Markdown en Vite.js.
-- **react-markdown**: Librería para renderizar Markdown como componentes React.
-- **gray-matter**: Para analizar el contenido de front matter en archivos Markdown.
+- [Vite](https://vitejs.dev/) — Bundler ultrarrápido
+- [React](https://reactjs.org/) — Librería frontend
+- [React Router DOM](https://reactrouter.com/) — Navegación tipo SPA
+- [Tailwind CSS](https://tailwindcss.com/) — Utilidades para estilos altamente personalizables
+- [Framer Motion](https://www.framer.com/motion/) — Animaciones fluidas y controladas por componentes
+- SCSS — Estilos personalizados para componentes concretos
+
+## 🧱 Estructura del proyecto
+
+El proyecto está organizado por componentes reutilizables, incluyendo:
+
+- `Header` con menú animado tipo off-canvas
+- `Hero` introductorio brutalista
+- `PostItem` para mostrar cada entrada en forma de tarjeta con zoom y grayscale
+- `PostDetail`, `TagList`, `Subscribe`, etc.
+
+Los datos se mantienen de momento de forma local como arrays JS o JSON (sin markdown ni CMS).
 
 ## Instalación
 
@@ -52,18 +62,6 @@ Sigue estos pasos para configurar el proyecto en tu entorno local:
 5. **Abre tu Navegador**
 
    Visita [http://localhost:3000](http://localhost:3000) para ver la aplicación en acción.
-
-## Estructura del Proyecto
-
-- `/src`: Contiene todos los archivos de código fuente de la aplicación.
-  - `/components`: Componentes React reutilizables.
-    - `/posts`: Componentes específicos para mostrar posts y etiquetas.
-  - `/pages`: Páginas de la aplicación, incluyendo la vista de detalle del post.
-  - `/utils`: Utilidades para cargar posts y manejar Markdown.
-- `/content/posts`: Carpeta que contiene los archivos Markdown para los posts.
-- `vite.config.js`: Configuración de Vite para la aplicación.
-- `tailwind.config.js`: Configuración de Tailwind CSS.
-- `package.json`: Archivo de configuración de dependencias y scripts.
 
 ## Creación de Nuevos Posts
 
@@ -98,13 +96,14 @@ Sigue estos pasos para configurar el proyecto en tu entorno local:
 4. Envía tu rama al repositorio remoto (`git push origin feature/nueva-caracteristica`).
 5. Crea una solicitud de extracción (pull request).
 
-## Licencia
+## 📝 Licencia
 
 Este proyecto está licenciado bajo la [MIT License](LICENSE).
 
-## Contacto
+## 👤 Autor
 
-Para cualquier pregunta o comentario, por favor contacta a [tu_email@example.com](mailto:tu_email@example.com).
+Proyecto desarrollado por [Óscar Lara](https://www.linkedin.com/in/oslar/).  
+Frontend developer & creative web designer.
 
 ### Notas:
 
